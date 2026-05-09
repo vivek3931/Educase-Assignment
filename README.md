@@ -66,8 +66,8 @@ Adds a new school to the database.
   {
     "name": "Mumbai University",
     "address": "Mumbai, Maharashtra 400098",
-    "latitude": 19.118508875472207,
-    "longitude": 72.91162627153677
+    "latitude": 19.1185,
+    "longitude": 72.9116
   }
   ```
 - **Success Response**: `201 Created`
@@ -85,7 +85,7 @@ Fetches all schools and sorts them by proximity to the user's location.
 ## 🌐 Deployment
 The API is designed to be easily deployable on platforms like Render, Railway, or Heroku. 
 
-**Deployment Link**: https://educase-g6m7.onrender.com
+**Deployment Link**: https://educase-g6m7.onrender.com/listSchools?latitude=19.234343&longitude=73.87634324
 
 ---
 Developed as part of the Educase Backend Assignment.
